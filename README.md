@@ -16,8 +16,8 @@ Aqui estão alguns dos meus projetos mais relevantes:
 <!-- start-projects -->
 - [re-aja](https://github.com/r-vilemen/re-aja) - re-aja, não fique parado e se torne um sedentário, mesmo estando no trabalho.
 - [search-repositories](https://github.com/r-vilemen/search-repositories) - Pesquisa de usuário do GitHub, juntamente com seus repositórios.
-- [template-next](https://github.com/r-vilemen/template-next) - Template genérico para projetos Next.js, projetado para acelerar o desenvolvimento. Com estrutura de pastas organizada e funcionalidades pré-configuradas, facilite o início de novas aplicações web.
-- [AspiToy](https://github.com/r-vilemen/AspiToy) - null
+- [template-next](https://github.com/r-vilemen/template-next) - Template para projetos Next.js, projetado para acelerar o desenvolvimento. Com estrutura de pastas organizada e funcionalidades pré-configuradas, facilite o início de novas aplicações web.
+- [AspiToy](https://github.com/r-vilemen/AspiToy) - Jogo Web de um robô aspirador autônomo com diversos obstáculos. 
 <!-- end-projects -->
 
 ### Tecnologias Principais
